@@ -1,0 +1,1 @@
+export const BACKEND_URL = "http://10.64.233.199:8080/api";
